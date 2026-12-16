@@ -5,3 +5,6 @@
     position: relative;
     size: 100px;
 }
+#hero-banner {
+    background-image: url("/images/pexels-sai-zainalin-zn-547935324-19880901.jpg");
+}
