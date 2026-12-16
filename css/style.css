@@ -7,4 +7,9 @@
 }
 #hero-banner {
     background-image: url("/images/pexels-sai-zainalin-zn-547935324-19880901.jpg");
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: auto;
 }
